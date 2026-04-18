@@ -1,0 +1,2 @@
+model,quant,perplexity,ppl_stderr,seconds,tokens,ctx,dataset,hardware
+Qwen-0.5B,Q4_0,17.4452,0.13476,86,299008,512,wikitext-2-raw/wiki.test.raw,Apple M2 Pro

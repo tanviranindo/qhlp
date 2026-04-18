@@ -1,0 +1,23 @@
+QHLP — checked-in numerical reference for scripts/verify_results.py
+===================================================================
+
+This file pins the numbers that the committed CSVs under data/results/
+are expected to reproduce when scripts/verify_results.py runs against
+them. It is the only thing the verifier compares against, so keep it in
+sync with whatever a fresh ./reproduce.sh produces.
+
+Pruning rates (baseline DP):
+    Qwen-0.5B   : 0.0000
+    Llama-3.2-1B: 0.0000
+    Qwen-1.5B   : 0.0417
+    Llama-3.2-3B: 0.1458
+
+Pareto top-accuracy pruning rate, Llama-3.2-3B: 0.205
+
+Migration times at 100 Mbps:
+    116 MB shard:  8.73 s
+    232 MB shard: 18.46 s
+    464 MB shard: 37.92 s
+
+Phase-aware speedup range across 4 prefill:decode ratios:
+    1.21x (decode-heavy) to 2.55x (prefill-heavy)

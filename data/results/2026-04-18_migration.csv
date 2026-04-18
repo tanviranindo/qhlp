@@ -1,0 +1,7 @@
+rate_mbit,size_mb,seconds,effective_mbit,notes
+100,116,8.7314,106.28,"1 Q8_0 layer of 3B-class model"
+100,232,18.4619,100.53,"2 layers"
+100,464,37.9237,97.88,"4 layers"
+1000,116,0.0292,31738.48,"noise: localhost loopback + small payload"
+1000,232,0.9466,1960.76,""
+1000,464,2.8926,1283.25,""

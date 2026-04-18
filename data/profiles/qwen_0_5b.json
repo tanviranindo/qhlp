@@ -1,0 +1,19 @@
+{
+  "model": "Qwen-0.5B",
+  "num_layers": 24,
+  "layer_bytes": {
+    "Q4_0": 15000000,
+    "Q4_K_M": 19000000,
+    "Q8_0": 28000000
+  },
+  "nodes": [
+    {"name": "server_a",      "cores": 8, "memory_gb": 16.0,
+     "throughput": {"Q4_0": {"pp": 620.0, "tg": 71.4}, "Q4_K_M": {"pp": 555.0, "tg": 68.0}, "Q8_0": {"pp": 1020.0, "tg": 63.8}}},
+    {"name": "workstation_b", "cores": 4, "memory_gb": 8.0,
+     "throughput": {"Q4_0": {"pp": 410.0, "tg": 82.0}, "Q4_K_M": {"pp": 370.0, "tg": 78.0}, "Q8_0": {"pp": 670.0, "tg": 72.5}}},
+    {"name": "desktop_c",     "cores": 2, "memory_gb": 4.0,
+     "throughput": {"Q4_0": {"pp": 240.0, "tg": 45.0}, "Q4_K_M": {"pp": 215.0, "tg": 42.0}, "Q8_0": {"pp": 355.0, "tg": 39.0}}},
+    {"name": "desktop_d",     "cores": 1, "memory_gb": 2.0,
+     "throughput": {"Q4_0": {"pp": 115.0, "tg": 24.5}, "Q4_K_M": {"pp": 102.0, "tg": 22.8}, "Q8_0": {"pp": 170.0, "tg": 21.0}}}
+  ]
+}
